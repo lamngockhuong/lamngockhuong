@@ -3,6 +3,7 @@
 I'm a Software Engineer with 8+ years of experience, and I’ve been lucky enough to also lead some amazing teams along the way.
 
 💡 I love digging into new technologies, optimizing performance and databases, and finding smarter ways to improve how we work.
+
 🌱 Always learning, always sharing — and excited to connect with the developer community here!
 
 ## 🧰 Tech I Enjoy
