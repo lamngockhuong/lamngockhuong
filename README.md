@@ -6,9 +6,13 @@ I'm a Senior Software Engineer and Backend Team Leader at Sun*, based in Da Nang
 
 💡 I prefer predictable systems over trendy stacks, clarity over cleverness, and shipping over endless refinement.
 
-🏅 [AWS Certified Developer – Associate](https://www.credly.com/badges/d1b85a50-5fdc-47ff-98d9-ff8691cbd6a3/) (2026)
-
 🌱 Always learning, always sharing, and happy to connect with the developer community here!
+
+## 🏅 Certifications
+
+- [Claude Certified Architect – Professional](https://www.credly.com/badges/29c24740-ea7f-4965-8268-366a319992bb/public_url) (Anthropic, 2026)
+- [Claude Certified Developer – Foundations](https://www.credly.com/badges/1b5879c4-dbf7-4ca7-96b5-0026bcfe81a4/public_url) (Anthropic, 2026)
+- [AWS Certified Developer – Associate](https://www.credly.com/badges/d1b85a50-5fdc-47ff-98d9-ff8691cbd6a3/) (Amazon Web Services, 2026)
 
 ## 🧰 Tech I Enjoy
 
